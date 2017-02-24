@@ -7,7 +7,7 @@ The new package java.util.function defines a wide variety of *Functional interfa
 
 Look at the diagram, to see the relationships between the different specializations of functional interfaces.
 
-![](https://github.com/egoliuk/java8-functional-interfaces/blob/master/src/FI%20unary%20Diagram.jpg)
+![](https://github.com/egoliuk/functional-interfaces-in-java8/blob/master/resources/diagram/FI_unary_diagram.jpg)
 
 The first group includes unary functional interfaces, that have a functional method which accepts one argument or doesn't accept anyone.
 - **Function**: Represents a function that accepts one argument and produces a result.
@@ -24,6 +24,6 @@ There are use cases that may have to operate on two arguments. For example, a fu
 - **BiPredicate**: Represents a predicate (boolean-valued function) of two arguments.
 - **BiConsumer**: Represents an operation that accepts two input arguments and returns no result (void).
 
-![](https://github.com/egoliuk/java8-functional-interfaces/blob/master/src/FI%20binary%20Diagram.jpg)
+![](https://github.com/egoliuk/functional-interfaces-in-java8/blob/master/resources/diagram/FI_binary_diagram.jpg)
 
 There are a lot of such specializations, so in the next sections, we'll look at them more in detail.
