@@ -27,4 +27,4 @@ In any unclear situation ~~go to bed~~ run through the <a target="_blank" href="
 This article has described the functional interfaces, which appeared in Java 8. They allow us to use lambda expressions and method references. This provides the support of programming in a functional style. In the next article, we will look at functional-style operations on streams of elements, such as map-reduce transformations on collections.
 
 I hope you found what you were looking for. The code examples, that show how functional interfaces can be used in the the Java 8, are available on
-<a target="_blank" href="https://github.com/egoliuk/java8-functional-interfaces">GitHub</a>.
+<a target="_blank" href="https://github.com/egoliuk/functional-interfaces-in-java8">GitHub</a>.
